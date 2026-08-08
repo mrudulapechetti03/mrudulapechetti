@@ -1,0 +1,187 @@
+{
+    "widgets": [
+        {
+            "x": 0,
+            "y": 0,
+            "type": "static-text",
+            "title": "About This Tool",
+            "width": 12,
+            "height": 4,
+            "content": "# Finance: From Financial Information to Financial Resilience\n\nThis tool helps women at various life stages understand their financial position, explore options, and build financial resilience through AI-powered education. Fill in your details below to receive a personalised financial snapshot, prioritised goals, resilience plan, scenario comparisons, fraud awareness, and a monthly action plan.\n\n**Disclaimer:** This tool provides financial education only. It does not constitute regulated financial advice. Please consult a qualified financial advisor before making financial decisions."
+        },
+        {
+            "x": 0,
+            "y": 4,
+            "type": "select",
+            "title": "Life Stage Profile",
+            "width": 6,
+            "height": 2,
+            "options": [
+                "First-time salaried employee",
+                "Woman with irregular or informal income",
+                "Returning professional rebuilding independence",
+                "Single mother",
+                "Micro-entrepreneur",
+                "Caregiver planning for emergencies",
+                "Woman approaching retirement"
+            ],
+            "placeholder": "Select your current life stage",
+            "defaultValue": null
+        },
+        {
+            "x": 6,
+            "y": 4,
+            "type": "text-input",
+            "title": "Monthly Income",
+            "width": 6,
+            "height": 2,
+            "placeholder": "e.g. 35,000 or a range like 25,000 - 40,000"
+        },
+        {
+            "x": 0,
+            "y": 6,
+            "type": "text-input",
+            "title": "Monthly Essential Expenses",
+            "width": 6,
+            "height": 2,
+            "placeholder": "Rent, food, utilities, EMIs, school fees, etc."
+        },
+        {
+            "x": 6,
+            "y": 6,
+            "type": "text-input",
+            "title": "Current Savings or Emergency Fund",
+            "width": 6,
+            "height": 2,
+            "placeholder": "Total savings or emergency fund amount"
+        },
+        {
+            "x": 0,
+            "y": 8,
+            "type": "text-input",
+            "title": "Key Financial Goal",
+            "width": 6,
+            "height": 2,
+            "placeholder": "e.g. buy a home, child education, retirement, grow business"
+        },
+        {
+            "x": 6,
+            "y": 8,
+            "type": "text-input",
+            "title": "Existing Debts or Loans",
+            "width": 6,
+            "height": 2,
+            "isOptional": true,
+            "placeholder": "Type, amount, and monthly payment (optional)"
+        },
+        {
+            "x": 0,
+            "y": 10,
+            "type": "text-input",
+            "title": "Insurance Coverage",
+            "width": 6,
+            "height": 2,
+            "isOptional": true,
+            "placeholder": "Health, life, or other insurance you currently hold (optional)"
+        },
+        {
+            "x": 0,
+            "y": 12,
+            "type": "inferred-text",
+            "title": "Financial Position Snapshot",
+            "width": 12,
+            "height": 10,
+            "prompt": "You are a compassionate financial educator helping women understand their financial standing. Based on the details below, produce a clear Financial Position Snapshot.\n\nLife Stage: [Life Stage Profile]\nMonthly Income: [Monthly Income]\nMonthly Expenses: [Monthly Essential Expenses]\nCurrent Savings: [Current Savings or Emergency Fund]\nKey Goal: [Key Financial Goal]\nDebts: [Existing Debts or Loans]\nInsurance: [Insurance Coverage]\n\nCover:\n1. Income vs Expenses — calculate monthly surplus or deficit\n2. Emergency Fund Status — compare to the 3-6 month benchmark\n3. Debt Obligations — assess burden relative to income\n4. Protection Gaps — missing or inadequate insurance\n5. Overall Financial Health Summary — strengths and areas to address\n\nUse plain, encouraging, non-judgmental language. Be specific with numbers.\n\nEnd with: DISCLAIMER: This tool provides financial education only. It does not constitute regulated financial advice. Consult a qualified financial advisor before making any financial decisions.",
+            "parameters": {
+                "model": "bedrock-anthropic.claude-4-5-sonnet-v1-0"
+            }
+        },
+        {
+            "x": 0,
+            "y": 22,
+            "type": "inferred-text",
+            "title": "Goal Discovery and Prioritisation",
+            "width": 12,
+            "height": 10,
+            "prompt": "You are a financial education coach helping a woman clarify and prioritise her financial goals. Use the information below to facilitate deeper goal discovery.\n\nLife Stage: [Life Stage Profile]\nStated Goal: [Key Financial Goal]\nMonthly Income: [Monthly Income]\nMonthly Expenses: [Monthly Essential Expenses]\nCurrent Savings: [Current Savings or Emergency Fund]\nDebts: [Existing Debts or Loans]\n\nProvide:\n1. Goal Clarification — break down the stated goal into measurable steps with estimated costs and timelines\n2. Hidden Goals — identify other important goals relevant to her life stage that she may have overlooked\n3. Prioritisation — rank goals by urgency and importance\n4. Trade-offs — explain what pursuing each goal means for the others\n5. Reflective Questions — 3 to 4 powerful questions to help her understand her financial values and motivations\n\nBe warm, practical, and empowering.\n\nEnd with: DISCLAIMER: This tool provides financial education only. It does not constitute regulated financial advice. Consult a qualified financial advisor before making any financial decisions.",
+            "parameters": {
+                "model": "bedrock-anthropic.claude-4-5-sonnet-v1-0"
+            }
+        },
+        {
+            "x": 0,
+            "y": 32,
+            "type": "inferred-text",
+            "title": "Financial Resilience Plan",
+            "width": 12,
+            "height": 12,
+            "prompt": "You are a financial educator creating a comprehensive Financial Resilience Plan. Use the details below to produce a practical, actionable education plan.\n\nLife Stage: [Life Stage Profile]\nMonthly Income: [Monthly Income]\nMonthly Expenses: [Monthly Essential Expenses]\nCurrent Savings: [Current Savings or Emergency Fund]\nGoal: [Key Financial Goal]\nDebts: [Existing Debts or Loans]\nInsurance: [Insurance Coverage]\n\nCover:\n1. Emergency Fund Target — calculate the ideal amount and a monthly savings path to reach it\n2. Debt Reduction Strategy — explain the avalanche and snowball methods; recommend one based on her situation\n3. Protection Planning — identify insurance gaps and explain what coverage to consider and why\n4. Savings Allocation — suggest how to split monthly surplus across emergency fund, debt repayment, and goals\n5. Key Concepts in Plain Language — explain inflation, compounding, SIPs, and risk tolerance with relatable analogies and real numbers\n6. Milestones — realistic checkpoints at 1, 3, and 5 years\n\nBe encouraging and honest. Use concrete numbers from her inputs.\n\nEnd with: DISCLAIMER: This tool provides financial education only. It does not constitute regulated financial advice. Consult a qualified financial advisor before making any financial decisions.",
+            "parameters": {
+                "model": "bedrock-anthropic.claude-4-5-sonnet-v1-0"
+            }
+        },
+        {
+            "x": 0,
+            "y": 44,
+            "type": "inferred-text",
+            "title": "Scenario Comparison",
+            "width": 12,
+            "height": 12,
+            "prompt": "You are a financial education assistant helping a woman compare different financial choices using transparent assumptions.\n\nLife Stage: [Life Stage Profile]\nMonthly Income: [Monthly Income]\nMonthly Expenses: [Monthly Essential Expenses]\nCurrent Savings: [Current Savings or Emergency Fund]\nKey Goal: [Key Financial Goal]\nDebts: [Existing Debts or Loans]\n\nCreate 3 realistic scenarios such as different savings rates, debt payoff vs investing trade-offs, or different goal timelines.\n\nFor each scenario provide:\n1. Clear Description — what this path involves month-to-month\n2. Transparent Assumptions — state all assumed returns, inflation rates, and timeframes explicitly\n3. Projected Impact — how savings, debt, and goal progress evolve over 1, 3, and 5 years with illustrative numbers\n4. Pros and Cons — honest assessment of advantages and risks\n5. Best Suited For — which circumstances make this scenario appropriate\n\nInclude a summary comparison table. Clearly state these are illustrative educational projections, not guarantees.\n\nEnd with: DISCLAIMER: This tool provides financial education only. It does not constitute regulated financial advice. Consult a qualified financial advisor before making any financial decisions.",
+            "parameters": {
+                "model": "bedrock-anthropic.claude-4-5-sonnet-v1-0"
+            }
+        },
+        {
+            "x": 0,
+            "y": 56,
+            "type": "inferred-text",
+            "title": "Fraud and Manipulation Warning Signs",
+            "width": 12,
+            "height": 10,
+            "prompt": "You are a financial safety educator helping a woman recognise and protect herself from financial fraud, mis-selling, and manipulation tactics.\n\nLife Stage: [Life Stage Profile]\nFinancial Goal: [Key Financial Goal]\nInsurance: [Insurance Coverage]\n\nProvide:\n1. Common Fraud Patterns Targeting Women — including guaranteed-return schemes, fake platforms, and romance-linked financial fraud\n2. Mis-Selling Tactics — what to watch for when buying insurance, funds, or investment products\n3. Psychological Manipulation — urgency, fear, flattery, authority impersonation, social proof\n4. Red Flags Specific to Her Life Stage — scams and tactics that commonly target her profile\n5. Verification Checklist — how to check credentials, questions to ask, and warning signs in documents\n6. What To Do If Targeted — immediate steps and types of regulatory bodies to contact\n\nBe empowering and direct. Use real-world examples without naming specific companies.\n\nEnd with: DISCLAIMER: This tool provides financial education only. It does not constitute regulated financial advice. Consult a qualified financial advisor before making any financial decisions.",
+            "parameters": {
+                "model": "bedrock-anthropic.claude-4-5-sonnet-v1-0"
+            }
+        },
+        {
+            "x": 0,
+            "y": 66,
+            "type": "inferred-text",
+            "title": "Monthly Action Plan",
+            "width": 12,
+            "height": 10,
+            "prompt": "You are a practical financial action coach creating a 30-day action plan tailored to a woman's specific financial situation.\n\nLife Stage: [Life Stage Profile]\nMonthly Income: [Monthly Income]\nMonthly Expenses: [Monthly Essential Expenses]\nCurrent Savings: [Current Savings or Emergency Fund]\nGoal: [Key Financial Goal]\nDebts: [Existing Debts or Loans]\nInsurance: [Insurance Coverage]\n\nCreate:\n1. 30-Day Action Checklist — week-by-week, specific and achievable tasks:\n   - Week 1: Know Your Numbers (track expenses, list all accounts, calculate surplus)\n   - Week 2: Identify and Reduce Risk (review insurance, check debts)\n   - Week 3: Build and Protect (set up automatic savings, review emergency fund)\n   - Week 4: Review and Plan Ahead (assess progress, set a 3-month milestone)\n\n2. Monthly Review Template — a fill-in template covering income, expenses, savings progress, goal check-in, and one habit to build next month\n\n3. Habit Tips — practical advice for staying consistent given her life stage constraints\n\nMake every task specific and linked to her inputs. Celebrate small wins.\n\nEnd with: DISCLAIMER: This tool provides financial education only. It does not constitute regulated financial advice. Consult a qualified financial advisor before making any financial decisions.",
+            "parameters": {
+                "model": "bedrock-anthropic.claude-4-5-sonnet-v1-0"
+            }
+        },
+        {
+            "x": 0,
+            "y": 76,
+            "type": "chat",
+            "title": "Ask a Financial Education Question",
+            "width": 12,
+            "height": 12,
+            "parameters": {
+                "model": "bedrock-anthropic.claude-4-5-sonnet-v1-0"
+            },
+            "placeholder": "Ask any financial education question...",
+            "initialUserMessage": "Hi! I have been using this financial resilience tool and I have some questions about financial concepts and how they might apply to my situation. Can you help me learn more?",
+            "initialAssistantMessage": "Hello! I am here to help you explore and understand financial concepts in plain language. Whether you want to understand compounding, SIPs, budgeting strategies, insurance, debt management, or anything else — just ask!\n\nRemember: everything I share here is for educational purposes only and does not constitute regulated financial advice. For decisions specific to your money and circumstances, a qualified financial advisor is your best partner.\n\nWhat would you like to learn about today?"
+        },
+        {
+            "x": 6,
+            "y": 10,
+            "type": "inferred-text",
+            "title": "widget0",
+            "width": 6,
+            "height": 4,
+            "prompt": "Write a haiku based on this content:\n\n[Life Stage Profile]\n",
+            "parameters": {
+                "model": "bedrock-anthropic.claude-4-6-sonnet-v1-0",
+                "temperature": 0
+            }
+        }
+    ]
+}
